@@ -1,5 +1,6 @@
 ![POON's GitHub stats](https://streak-stats.demolab.com/?user=pnwttklm)
 ![LeetCode Stats](https://leetcard.jacoblin.cool/pnwttklm?theme=light&font=Inter)
+<img src="https://komarev.com/ghpvc/?username=pnwttklm&style=flat-square&color=0891b2&label=Profile+Views" alt="profile views" />
 # Poonyawatt Klumnaim 👋
 
 Software Engineer | Full-Stack | AI  
